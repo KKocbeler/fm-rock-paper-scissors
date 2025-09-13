@@ -1,0 +1,163 @@
+@use "../../styles/variables" as *;
+
+.game-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    height: 95vh;
+    text-align: center;
+    padding: 1rem;
+    header {
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: .75rem;
+            border: 2px solid var(--text-green);
+            border-radius: .5rem;
+            .title {
+                font-size: 1.125rem;
+                max-width: 5rem;
+                text-align: start;
+                line-height: 1rem;
+                color: var(--text-green);
+            }
+
+            .scoreboard {
+                padding: .5rem 1.5rem;
+                background-color: var(--text-green);
+                border-radius: .25rem;
+                .scoreboard__title {
+                    font-size: 1rem;
+                    color: var(--text-dark);
+                }
+
+                .scoreboard__score {
+                    font-size: 2rem;
+                    color: var(--text-dark);
+                }
+            }
+        }
+    }
+
+    main {
+        .choices {
+            display: flex;
+            justify-content: center;
+            gap: 3.5rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+            background-image: url("/public/images/bg-triangle.svg");
+            background-repeat: no-repeat;
+            background-size: 15rem;
+            background-position: center;
+        }
+
+        .results {
+            min-width: 21rem;
+            .cards {
+                display: flex;
+                justify-content: space-around;
+                .card {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    gap: 1rem;
+
+                    p {
+                        font-size: 1.125rem;
+                        margin-bottom: 1rem;
+                    }
+
+                    .choice-btn {
+                        &.wave {
+                            box-shadow:
+                                0 0 0 20px rgba(255, 255, 255, 0.25),
+                                0 0 0 40px rgba(255, 255, 255, 0.15),
+                                0 0 0 60px rgba(255, 255, 255, 0.08),
+                                0 0 0 80px rgba(255, 255, 255, 0.04);
+                        }
+                    }
+                }
+            }
+
+            h2 {
+                margin: 2rem 0;
+                font-size: 2rem;
+            }
+            .reset-btn {
+                padding: 0.8rem 3rem;
+                color: var(--text-dark);
+                background-color: var(--text-green);
+                letter-spacing: .2rem;
+                border: 1px solid var(--text-green);
+                border-radius: .5rem;
+                transition: background-color 0.3s;
+
+                &:hover {
+                    background-color: var(--text-dark);
+                    color: var(--text-green);
+                }
+            }
+        }
+
+        @media(min-width: 768px) {
+            .results {
+            flex-direction: row;
+            justify-content: center;
+            gap: 4rem;
+            }
+        }
+        
+    }
+
+    footer {
+        .rules {
+            background-color: transparent;
+            color: var(--text-green);
+            padding: .5rem 2rem;
+            border: 1px solid var(--text-green);
+            border-radius: .5rem;
+        }
+    }
+
+    .rules-body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 3rem;
+        flex-direction: column;
+        position: absolute;
+        inset: 20%;
+        border-radius: 1rem;
+        background-color: var(--text-white);
+        visibility: hidden;
+        opacity: 0;
+        transform: scale(.9);
+        transition: all .3s ease;
+        max-width: 500px;
+        &.show {
+            visibility: visible;
+            opacity: 1;
+            transform: scale(1);
+        }
+        h2 {
+            color: var(--text-dark);
+        }
+    }
+
+    @media (min-width: 600px) {
+        width: 38rem;
+
+        main {
+            .choices {
+                background-size: auto;
+            }
+        }
+    }
+}
+
+
+

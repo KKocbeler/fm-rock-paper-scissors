@@ -1,0 +1,28 @@
+@use "../../styles/variables" as *;
+
+.choice-btn {
+  width: 7.5rem; height: 7.5rem;
+  border-radius: 50%;
+  font-weight: bold;
+  color: #485C7A;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  }
+
+  &.rock { border: .75rem solid var(--red-600); }
+  &.paper { border: .75rem solid var(--blue-500); }
+  &.scissors { border: .75rem solid var(--gold-500); }
+
+  @media (min-width: 500px) {
+    width: 10rem; height: 10rem;
+  }
+}

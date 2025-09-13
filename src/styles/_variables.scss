@@ -1,0 +1,20 @@
+:root{
+  --gold-500:  hsl(39, 89%, 49%);
+  --gold-600:  hsl(28, 76%, 44%);
+  --blue-500:  hsl(230, 89%, 62%);
+  --blue-700:  hsl(229, 64%, 46%);
+  --red-600:   hsl(349, 71%, 52%);
+  --red-800:   hsl(347, 75%, 35%);
+  --purple-600:hsl(261, 73%, 60%);
+  --purple-700:hsl(261, 51%, 44%);
+  --ltblue-400: hsl(189, 59%, 53%);
+  --ltblue-500: hsl(194, 58%, 42%);
+  --navy-900:  hsl(229, 25%, 31%); 
+  --score-blue: hsl(229, 64%, 46%);
+  --gray-600:   hsl(246, 11%, 37%);
+  --bg-gradient: radial-gradient(circle at 10% 10%, hsl(214, 47%, 23%), hsl(237, 48%, 15%));
+  --text-white: hsl(0, 0%, 99%);
+  --text-green: hsl(136, 100%, 50%);
+  --text-dark: hsl(0, 0%, 6%);
+  --muted: var(--gray-600);
+}
